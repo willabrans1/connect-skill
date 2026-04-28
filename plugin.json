@@ -1,0 +1,14 @@
+{
+  "name": "connect-skill",
+  "description": "Copilot CLI skill for building evidence-based Annual Connect documents — impact PDFs, connect form text, and growth strategies using MCP data and screenshot evidence.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Will Branstetter"
+  },
+  "homepage": "https://github.com/willabrans1/connect-skill",
+  "repository": "https://github.com/willabrans1/connect-skill.git",
+  "license": "MIT",
+  "keywords": ["connect", "annual-review", "impact", "performance", "copilot", "mcp", "pdf"],
+  "category": "productivity",
+  "skills": "skills/"
+}
